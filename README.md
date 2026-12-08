@@ -1,3 +1,9 @@
+<!-- ez-banner:start -->
+<p align="center">
+  <a href="https://kelin.studio"><img src=".github/assets/banner.png" alt="Agent Kit, by Kelin Studio" width="100%"></a>
+</p>
+<!-- ez-banner:end -->
+
 # agent-kit
 
 Shared TypeScript kit for brand MCP servers by Kelin Studio. It lets an AI agent (Claude, ChatGPT, Gemini and others) book, quote or pay for a person on a brand's own site, and confirm it back through the agent, by email and by WhatsApp.
@@ -40,3 +46,20 @@ scripts/sync.sh ../some-brand/nextjs
 ## Licence
 
 MIT. Built by Kelin Studio in Singapore.
+
+<!-- ez-footer:start -->
+---
+
+<p align="center">
+  <a href="https://kelin.studio"><img src=".github/assets/footer.png" alt="Kelin Studio" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://kelin.studio">Website</a> &nbsp;&middot;&nbsp;
+  <a href="https://github.com/Kelin-Studio">GitHub</a>
+</p>
+
+<p align="center">
+  <sub>Built by <a href="https://kelin.studio">Kelin Studio</a>.</sub>
+</p>
+<!-- ez-footer:end -->
