@@ -48,7 +48,8 @@ export const HINTS: Record<ToolKind, { readOnlyHint: boolean; destructiveHint: b
   destructive: { readOnlyHint: false, destructiveHint: true, idempotentHint: true, openWorldHint: true },
 };
 
-export interface ToolDef<I extends z.ZodRawShape = z.ZodRawShape, O extends z.ZodRawShape = z.ZodRawShape> {
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+export interface ToolDef<I extends z.ZodRawShape = any, O extends z.ZodRawShape = any> {
   name: string;
   title: string;
   description: string;
